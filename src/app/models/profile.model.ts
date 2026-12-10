@@ -2,6 +2,7 @@ export interface ProfileSocial {
   readonly github: string;
   readonly linkedin: string;
   readonly instagram: string;
+  readonly whatsapp: string;
 }
 
 export interface Profile {
