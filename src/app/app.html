@@ -10,27 +10,12 @@
   @if (profile(); as data) {
     <header class="header">
       <nav class="navbar" aria-label="Navegação principal">
-        <a
-          href="#home"
-          class="brand"
-          (click)="navigateTo($event, '#home')"
-        >
+        <a href="#home" class="brand" (click)="navigateTo($event, '#home')">
           <span class="brand-symbol">
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" />
             </svg>
           </span>
-
           <span class="brand-identity">
             <strong>{{ data.name }}.</strong>
             <small>INDEPENDENT DEVELOPER</small>
@@ -38,85 +23,35 @@
         </a>
 
         <div class="nav-links">
-          <a
-            href="#home"
-            (click)="navigateTo($event, '#home')"
-          >
-            <span>01</span>
-            Início
+          <a href="#home" (click)="navigateTo($event, '#home')">
+            <span>01</span> Início
           </a>
-
-          <a
-            href="#about"
-            (click)="navigateTo($event, '#about')"
-          >
-            <span>02</span>
-            Sobre
+          <a href="#about" (click)="navigateTo($event, '#about')">
+            <span>02</span> Sobre
           </a>
-
-          <a
-            href="#technologies"
-            (click)="navigateTo($event, '#technologies')"
-          >
-            <span>03</span>
-            Stack
+          <a href="#technologies" (click)="navigateTo($event, '#technologies')">
+            <span>03</span> Stack
           </a>
-
-          <a
-            href="#projects"
-            (click)="navigateTo($event, '#projects')"
-          >
-            <span>04</span>
-            Projetos
+          <a href="#projects" (click)="navigateTo($event, '#projects')">
+            <span>04</span> Projetos
           </a>
         </div>
 
         <div class="nav-actions">
-          <button
-            type="button"
-            class="theme-toggle"
-            [attr.aria-label]="
-              isDark() ? 'Ativar tema claro' : 'Ativar tema escuro'
-            "
-            (click)="toggleTheme()"
-          >
+          <button type="button" class="theme-toggle" [attr.aria-label]="isDark() ? 'Ativar tema claro' : 'Ativar tema escuro'" (click)="toggleTheme()">
             @if (isDark()) {
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="4" />
                 <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" />
               </svg>
             } @else {
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z" />
               </svg>
             }
           </button>
 
-          <a
-            href="#contact"
-            class="nav-contact"
-            (click)="navigateTo($event, '#contact')"
-          >
+          <a href="#contact" class="nav-contact" (click)="navigateTo($event, '#contact')">
             Let's Talk
             <span aria-hidden="true">↗</span>
           </a>
@@ -152,48 +87,27 @@
           </div>
 
           <h1 class="hero-title">
-            <span class="hero-title-line">
-              FULL
-            </span>
-
+            <span class="hero-title-line">FULL</span>
             <span class="hero-title-line outline-text">
               STACK<span class="title-dot">.</span>
             </span>
-
-            <span class="hero-title-line gradient-text">
-              DEVELOPER
-            </span>
+            <span class="hero-title-line gradient-text">DEVELOPER</span>
           </h1>
 
           <div class="hero-introduction">
             <span class="introduction-line"></span>
-
             <div>
-              <h2>
-                Olá, eu sou <strong>{{ data.name }}.</strong>
-              </h2>
-
-              <p class="hero-description">
-                {{ data.description }}
-              </p>
+              <h2>Olá, eu sou <strong>{{ data.name }}.</strong></h2>
+              <p class="hero-description">{{ data.description }}</p>
             </div>
           </div>
 
           <div class="hero-actions">
-            <a
-              href="#projects"
-              class="button button-primary magnetic-button"
-              (click)="navigateTo($event, '#projects')"
-            >
+            <a href="#projects" class="button button-primary magnetic-button" (click)="navigateTo($event, '#projects')">
               <span>Explorar projetos</span>
               <span class="button-arrow" aria-hidden="true">↗</span>
             </a>
-
-            <a
-              href="#about"
-              class="button button-secondary"
-              (click)="navigateTo($event, '#about')"
-            >
+            <a href="#about" class="button button-secondary" (click)="navigateTo($event, '#about')">
               Conheça meu trabalho
             </a>
           </div>
@@ -211,14 +125,12 @@
                 <span class="status-indicator"></span>
                 SYSTEM ONLINE
               </span>
-
               <span class="profile-id">DEV_001</span>
             </div>
 
             <div class="profile-image-container">
               <div class="profile-ring"></div>
               <div class="profile-ring-secondary"></div>
-
               <div class="image-corner corner-tl"></div>
               <div class="image-corner corner-tr"></div>
               <div class="image-corner corner-bl"></div>
@@ -239,12 +151,8 @@
             </div>
 
             <div class="profile-information">
-              <span class="profile-label">
-                IDENTITY / DEVELOPER
-              </span>
-
+              <span class="profile-label">IDENTITY / DEVELOPER</span>
               <h3>{{ data.name }}</h3>
-
               <p>{{ data.role }}</p>
             </div>
 
@@ -256,10 +164,7 @@
           </div>
 
           <div class="floating-card floating-code">
-            <span class="floating-icon" aria-hidden="true">
-              &lt;/&gt;
-            </span>
-
+            <span class="floating-icon" aria-hidden="true">&lt;/&gt;</span>
             <div>
               <small>ARCHITECTURE</small>
               <strong>Clean Code</strong>
@@ -268,21 +173,10 @@
 
           <div class="floating-card floating-performance">
             <span class="floating-icon">
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z" />
               </svg>
             </span>
-
             <div>
               <small>OPTIMIZATION</small>
               <strong>Performance</strong>
@@ -291,40 +185,22 @@
         </div>
 
         <div class="hero-bottom">
-          <a
-            href="#about"
-            class="scroll-indicator"
-            (click)="navigateTo($event, '#about')"
-          >
+          <a href="#about" class="scroll-indicator" (click)="navigateTo($event, '#about')">
             <span class="scroll-mouse" aria-hidden="true">
               <span></span>
             </span>
-
             SCROLL TO EXPLORE
           </a>
 
           <div class="hero-location">
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-
             {{ data.location }}
           </div>
 
-          <span class="hero-edition">
-            DESIGN & CODE / 2026
-          </span>
+          <span class="hero-edition">DESIGN & CODE / 2026</span>
         </div>
       </section>
 
@@ -336,7 +212,6 @@
               <span class="marquee-separator">✳</span>
             </span>
           }
-
           @for (technology of data.technologies; track $index) {
             <span class="marquee-item">
               {{ technology }}
@@ -348,10 +223,7 @@
 
       <section id="about" class="section about-section">
         <div class="section-heading">
-          <span class="section-index">
-            01 / THE DEVELOPER
-          </span>
-
+          <span class="section-index">01 / THE DEVELOPER</span>
           <h2 class="section-title">
             ENGINEERING
             <span class="outline-text">DIGITAL</span>
@@ -368,14 +240,9 @@
 
             <div class="about-card-content">
               <span class="card-label">ABOUT ME</span>
-
               <h3>Além do código.</h3>
-
               <p>{{ data.description }}</p>
-
-              <p class="about-highlight">
-                {{ data.headline }}
-              </p>
+              <p class="about-highlight">{{ data.headline }}</p>
             </div>
 
             <div class="about-details">
@@ -383,7 +250,6 @@
                 <span>Especialidade</span>
                 <strong>{{ data.role }}</strong>
               </div>
-
               <div class="detail-item">
                 <span>Localização</span>
                 <strong>{{ data.location }}</strong>
@@ -398,7 +264,6 @@
                 <span></span>
                 <span></span>
               </div>
-
               <span>developer.ts</span>
               <span class="terminal-status">●</span>
             </div>
@@ -436,24 +301,14 @@
                 <span>: [</span>
               </div>
 
-              @for (
-                technology of data.technologies;
-                track $index;
-                let i = $index;
-                let last = $last
-              ) {
+              @for (technology of data.technologies; track $index; let i = $index; let last = $last) {
                 <div class="code-line">
                   <span class="line-number">
                     {{ i + 5 < 10 ? '0' : '' }}{{ i + 5 }}
                   </span>
-
                   <span class="code-indent"></span>
                   <span class="code-indent"></span>
-
-                  <span class="code-string">
-                    '{{ technology }}'
-                  </span>
-
+                  <span class="code-string">'{{ technology }}'</span>
                   @if (!last) {
                     <span>,</span>
                   }
@@ -464,7 +319,6 @@
                 <span class="line-number">
                   {{ data.technologies.length + 5 < 10 ? '0' : '' }}{{ data.technologies.length + 5 }}
                 </span>
-
                 <span class="code-indent"></span>
                 <span>],</span>
               </div>
@@ -473,20 +327,16 @@
                 <span class="line-number">
                   {{ data.technologies.length + 6 < 10 ? '0' : '' }}{{ data.technologies.length + 6 }}
                 </span>
-
                 <span class="code-indent"></span>
                 <span class="code-property">available</span>
                 <span>: </span>
-                <span class="code-boolean">
-                  {{ data.available }}
-                </span>
+                <span class="code-boolean">{{ data.available }}</span>
               </div>
 
               <div class="code-line">
                 <span class="line-number">
                   {{ data.technologies.length + 7 < 10 ? '0' : '' }}{{ data.technologies.length + 7 }}
                 </span>
-
                 <span>&#125;;</span>
               </div>
 
@@ -499,29 +349,14 @@
           </article>
 
           <article class="bento-card expertise-card">
-            <span class="card-label">
-              01 / FRONTEND
-            </span>
-
+            <span class="card-label">01 / FRONTEND</span>
             <div class="expertise-icon">
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="3" width="20" height="18" rx="2" />
                 <path d="M2 8h20M6 5.5h.01M9 5.5h.01M8 12l-3 3 3 3M16 12l3 3-3 3M14 11l-4 8" />
               </svg>
             </div>
-
             <h3>Frontend Engineering</h3>
-
             <p>
               Interfaces modernas, responsivas e interativas,
               com arquitetura escalável e experiências digitais
@@ -530,30 +365,15 @@
           </article>
 
           <article class="bento-card expertise-card">
-            <span class="card-label">
-              02 / BACKEND
-            </span>
-
+            <span class="card-label">02 / BACKEND</span>
             <div class="expertise-icon">
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="18" height="7" rx="2" />
                 <rect x="3" y="14" width="18" height="7" rx="2" />
                 <path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6" />
               </svg>
             </div>
-
             <h3>Backend Engineering</h3>
-
             <p>
               APIs, integração de sistemas, processamento de dados
               e arquiteturas orientadas à segurança e performance.
@@ -561,29 +381,14 @@
           </article>
 
           <article class="bento-card expertise-card">
-            <span class="card-label">
-              03 / DESKTOP
-            </span>
-
+            <span class="card-label">03 / DESKTOP</span>
             <div class="expertise-icon">
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.4"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="2" y="3" width="20" height="14" rx="2" />
                 <path d="M8 21h8M12 17v4M7 8l-2 2 2 2M17 8l2 2-2 2M14 7l-4 6" />
               </svg>
             </div>
-
             <h3>Desktop Development</h3>
-
             <p>
               Aplicações desktop com C#, WinUI, WPF e XAML,
               combinando interfaces modernas e recursos nativos.
@@ -592,20 +397,13 @@
         </div>
       </section>
 
-      <section
-        id="technologies"
-        class="section technologies-section"
-      >
+      <section id="technologies" class="section technologies-section">
         <div class="section-heading">
-          <span class="section-index">
-            02 / TECHNOLOGY ECOSYSTEM
-          </span>
-
+          <span class="section-index">02 / TECHNOLOGY ECOSYSTEM</span>
           <h2 class="section-title">
             BUILT WITH
             <span class="gradient-text">TECHNOLOGY.</span>
           </h2>
-
           <p>
             Tecnologias que transformam conceitos em soluções
             digitais modernas, eficientes e escaláveis.
@@ -613,93 +411,52 @@
         </div>
 
         <div class="technologies-grid">
-          @for (
-            technology of data.technologies;
-            track $index;
-            let i = $index
-          ) {
-            <article
-              class="technology-card"
-              [style.--index]="i"
-            >
+          @for (technology of data.technologies; track $index; let i = $index) {
+            <article class="technology-card" [style.--index]="i">
               <div class="technology-card-header">
                 <span class="technology-index">
                   TECH / {{ i + 1 < 10 ? '0' : '' }}{{ i + 1 }}
                 </span>
-
                 <span class="technology-indicator"></span>
               </div>
 
               <div class="technology-symbol" aria-hidden="true">
                 @switch (technology) {
                   @case ('Angular') {
-                    <svg
-                      width="64"
-                      height="64"
-                      viewBox="0 0 48 48"
-                      fill="currentColor"
-                    >
+                    <svg width="64" height="64" viewBox="0 0 48 48" fill="currentColor">
                       <path d="M24 2 4 9l3 27 17 10 17-10 3-27L24 2Zm0 9 13 27h-6l-3-7h-8l-3 7h-6l13-27Zm0 10-3 6h6l-3-6Z" />
                     </svg>
                   }
-
                   @case ('Next.js') {
                     <span class="technology-monogram">N.</span>
                   }
-
                   @case ('TypeScript') {
                     <span class="technology-monogram">TS</span>
                   }
-
                   @case ('PHP') {
                     <span class="technology-monogram">php</span>
                   }
-
                   @case ('Tailwind CSS') {
-                    <svg
-                      width="64"
-                      height="64"
-                      viewBox="0 0 48 48"
-                      fill="currentColor"
-                    >
+                    <svg width="64" height="64" viewBox="0 0 48 48" fill="currentColor">
                       <path d="M24 10c-6.4 0-10.4 3.2-12 9.6 2.4-3.2 5.2-4.4 8.4-3.6 1.8.5 3.1 1.8 4.6 3.3 2.4 2.5 5.2 5.3 11 5.3 6.4 0 10.4-3.2 12-9.6-2.4 3.2-5.2 4.4-8.4 3.6-1.8-.5-3.1-1.8-4.6-3.3C32.6 12.8 29.8 10 24 10ZM12 24.6C5.6 24.6 1.6 27.8 0 34.2c2.4-3.2 5.2-4.4 8.4-3.6 1.8.5 3.1 1.8 4.6 3.3 2.4 2.5 5.2 5.3 11 5.3 6.4 0 10.4-3.2 12-9.6-2.4 3.2-5.2 4.4-8.4 3.6-1.8-.5-3.1-1.8-4.6-3.3-2.4-2.5-5.2-5.3-11-5.3Z" />
                     </svg>
                   }
-
                   @case ('C#') {
                     <span class="technology-monogram">C#</span>
                   }
-
                   @case ('WinUI') {
-                    <svg
-                      width="56"
-                      height="56"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                    >
+                    <svg width="56" height="56" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M2 3h9v8H2zM13 3h9v8h-9zM2 13h9v8H2zM13 13h9v8h-9z" />
                     </svg>
                   }
-
                   @case ('WPF') {
                     <span class="technology-monogram">WPF</span>
                   }
-
                   @case ('XAML') {
                     <span class="technology-monogram">XAML</span>
                   }
-
                   @default {
-                    <svg
-                      width="56"
-                      height="56"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.5"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
+                    <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                       <path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" />
                     </svg>
                   }
@@ -711,9 +468,7 @@
                 <span>DEVELOPMENT STACK</span>
               </div>
 
-              <span class="technology-arrow" aria-hidden="true">
-                ↗
-              </span>
+              <span class="technology-arrow" aria-hidden="true">↗</span>
             </article>
           }
         </div>
@@ -721,15 +476,11 @@
 
       <section id="projects" class="section projects-section">
         <div class="section-heading">
-          <span class="section-index">
-            03 / SELECTED WORK
-          </span>
-
+          <span class="section-index">03 / SELECTED WORK</span>
           <h2 class="section-title">
             SELECTED
             <span class="gradient-text">PROJECTS.</span>
           </h2>
-
           <p>
             Desenvolvimento de soluções digitais com foco em
             inovação, arquitetura e experiência do usuário.
@@ -737,10 +488,7 @@
         </div>
 
         <div class="projects-placeholder bento-card">
-          <div
-            class="project-grid-background"
-            aria-hidden="true"
-          ></div>
+          <div class="project-grid-background" aria-hidden="true"></div>
 
           <div class="project-placeholder-content">
             <span class="project-status">
@@ -748,45 +496,23 @@
               WORK IN PROGRESS
             </span>
 
-            <svg
-              width="80"
-              height="80"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="0.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
+            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m12 2 10 5v10l-10 5-10-5V7l10-5Z" />
               <path d="m2 7 10 5 10-5M12 12v10M7 4.5l10 5v5" />
             </svg>
 
             <h3>Building what's next.</h3>
-
-            <p>
-              Novos projetos serão apresentados em breve.
-            </p>
+            <p>Novos projetos serão apresentados em breve.</p>
           </div>
         </div>
       </section>
 
       <section id="contact" class="section contact-section">
         <div class="contact-card">
-          <span class="section-index">
-            04 / GET IN TOUCH
-          </span>
+          <span class="section-index">04 / GET IN TOUCH</span>
 
-          <div
-            class="contact-orbit contact-orbit-primary"
-            aria-hidden="true"
-          ></div>
-
-          <div
-            class="contact-orbit contact-orbit-secondary"
-            aria-hidden="true"
-          ></div>
+          <div class="contact-orbit contact-orbit-primary" aria-hidden="true"></div>
+          <div class="contact-orbit contact-orbit-secondary" aria-hidden="true"></div>
 
           <h2 class="contact-title">
             HAVE AN IDEA?
@@ -800,71 +526,36 @@
           </p>
 
           <div class="contact-actions">
-            <a
-              href="https://wa.me/5551997421833"
-              class="button button-primary magnetic-button"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Conversar pelo WhatsApp: +55 51 99742-1833"
-            >
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-              >
+            <a href="https://wa.me/5551997421833" class="button button-primary magnetic-button" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp: +55 51 99742-1833">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.693.626.712.226 1.36.194 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.249c.001-5.45 4.436-9.884 9.888-9.884a9.82 9.82 0 0 1 6.988 2.898 9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.466 3.488A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.477-8.413Z" />
               </svg>
-
               <span>WhatsApp</span>
-
               <span class="button-arrow" aria-hidden="true">↗</span>
             </a>
 
             @if (data.email) {
-              <a
-                [href]="'mailto:' + data.email"
-                class="button button-primary magnetic-button"
-              >
+              <a [href]="'mailto:' + data.email" class="button button-primary magnetic-button">
                 <span>Entre em contato</span>
                 <span class="button-arrow" aria-hidden="true">↗</span>
               </a>
             }
 
             @if (data.social.github) {
-              <a
-                [href]="data.social.github"
-                class="button button-secondary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub
-                <span aria-hidden="true">↗</span>
+              <a [href]="data.social.github" class="button button-secondary" target="_blank" rel="noopener noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
               </a>
             }
 
             @if (data.social.linkedin) {
-              <a
-                [href]="data.social.linkedin"
-                class="button button-secondary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn
-                <span aria-hidden="true">↗</span>
+              <a [href]="data.social.linkedin" class="button button-secondary" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
               </a>
             }
 
             @if (data.social.instagram) {
-              <a
-                [href]="data.social.instagram"
-                class="button button-secondary"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Instagram
-                <span aria-hidden="true">↗</span>
+              <a [href]="data.social.instagram" class="button button-secondary" target="_blank" rel="noopener noreferrer">
+                Instagram <span aria-hidden="true">↗</span>
               </a>
             }
           </div>
@@ -881,62 +572,92 @@
 
     <footer class="footer">
       <div class="footer-content">
-        <div class="footer-identity">
-          <span class="brand">
-            {{ data.name }}<span class="accent">.</span>
-          </span>
+        <div class="footer-main">
+          <div class="footer-identity">
+            <span class="section-index">05 / END OF EXPERIENCE</span>
 
-          <span>
-            INDEPENDENT SOFTWARE DEVELOPER
-          </span>
+            <a href="#home" class="brand" (click)="scrollToTop($event)">
+              {{ data.name }}<span class="accent">.</span>
+            </a>
+
+            <p>Independent Software Developer</p>
+            <span class="footer-location">{{ data.location }}</span>
+          </div>
+
+          <nav class="footer-navigation" aria-label="Navegação do rodapé">
+            <h2 class="footer-label">01 / EXPLORE</h2>
+            <a href="#home" (click)="navigateTo($event, '#home')">Início</a>
+            <a href="#about" (click)="navigateTo($event, '#about')">Sobre</a>
+            <a href="#technologies" (click)="navigateTo($event, '#technologies')">Tecnologias</a>
+            <a href="#projects" (click)="navigateTo($event, '#projects')">Projetos</a>
+          </nav>
+
+          <div class="footer-contact">
+            <h2 class="footer-label">02 / CONNECT</h2>
+
+            <a href="https://wa.me/5551997421833" target="_blank" rel="noopener noreferrer">
+              WhatsApp <span aria-hidden="true">↗</span>
+            </a>
+
+            @if (data.social.github) {
+              <a [href]="data.social.github" target="_blank" rel="noopener noreferrer">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            }
+
+            @if (data.social.linkedin) {
+              <a [href]="data.social.linkedin" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+            }
+
+            @if (data.social.instagram) {
+              <a [href]="data.social.instagram" target="_blank" rel="noopener noreferrer">
+                Instagram <span aria-hidden="true">↗</span>
+              </a>
+            }
+
+            @if (data.email) {
+              <a [href]="'mailto:' + data.email">
+                E-mail <span aria-hidden="true">↗</span>
+              </a>
+            }
+          </div>
+
+          <div class="footer-return">
+            <a href="#home" class="back-to-top" aria-label="Voltar ao topo" (click)="scrollToTop($event)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 19V5M5 12l7-7 7 7" />
+              </svg>
+            </a>
+            <span>BACK TO TOP</span>
+          </div>
         </div>
 
-        <div class="footer-credit">
-          <span>
-            DESIGNED & DEVELOPED WITH PURPOSE.
-          </span>
+        <div class="footer-bottom">
+          <span>© 2026 {{ data.name }}. Todos os direitos reservados.</span>
 
-          <span>
-            ANGULAR / PHP / THREE.JS / GSAP
-          </span>
+          <div class="footer-credit">
+            <span>DESIGNED &amp; DEVELOPED WITH PURPOSE.</span>
+            <span>ANGULAR / TYPESCRIPT / THREE.JS / GSAP</span>
+          </div>
+
+          @if (data.available) {
+            <div class="footer-status">
+              <span class="status-indicator"></span>
+              AVAILABLE FOR WORK
+            </div>
+          }
         </div>
-
-        <a
-          href="#home"
-          class="back-to-top"
-          aria-label="Voltar ao topo"
-          (click)="scrollToTop($event)"
-        >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M12 19V5M5 12l7-7 7 7" />
-          </svg>
-        </a>
       </div>
     </footer>
   } @else if (profile() === undefined) {
-    <div
-      class="loading-screen"
-      role="status"
-      aria-live="polite"
-    >
+    <div class="loading-screen" role="status" aria-live="polite">
       <div class="loader-identity">
         <span>&lt;/&gt;</span>
       </div>
-
       <div class="loading-spinner"></div>
-
       <span>INITIALIZING EXPERIENCE</span>
-
       <div class="loading-progress">
         <span></span>
       </div>
@@ -944,13 +665,8 @@
   } @else {
     <div class="error-screen" role="alert">
       <span class="error-code">503</span>
-
       <h1>System unavailable.</h1>
-
-      <p>
-        Não foi possível estabelecer conexão com o servidor.
-      </p>
-
+      <p>Não foi possível estabelecer conexão com o servidor.</p>
       <a href="/" class="button button-primary">
         Reconectar
         <span aria-hidden="true">↗</span>
