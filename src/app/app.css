@@ -2285,3 +2285,51 @@
     transition: none;
   }
 }
+
+.technology-card .technology-symbol {
+  opacity: 1;
+  filter: none;
+}
+
+.technology-card:nth-child(1) .technology-symbol {
+  color: #dd0031;
+}
+
+.technology-card:nth-child(2) .technology-symbol {
+  color: var(--text-primary);
+}
+
+.technology-card:nth-child(3) .technology-symbol {
+  color: #3178c6;
+}
+
+.technology-card:nth-child(4) .technology-symbol {
+  color: #777bb4;
+}
+
+.technology-card:nth-child(5) .technology-symbol {
+  color: #06b6d4;
+}
+
+.technology-card:nth-child(6) .technology-symbol {
+  color: #9b4f96;
+}
+
+.technology-card:nth-child(7) .technology-symbol {
+  color: #0078d4;
+}
+
+.technology-card:nth-child(8) .technology-symbol {
+  color: #512bd4;
+}
+
+.technology-card:nth-child(9) .technology-symbol {
+  color: #0c54c2;
+}
+
+.technology-card .technology-symbol svg,
+.technology-card .technology-symbol .technology-monogram {
+  color: inherit;
+  opacity: 1;
+  filter: none;
+}
